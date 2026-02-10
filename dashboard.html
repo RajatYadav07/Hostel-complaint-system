@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complaint Analytics</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+ margin:0;
+ font-family:Calibri, sans-serif;
+ background:linear-gradient(120deg,#eef3ff,#f8fbff);
+}
+
+/* HEADER */
+.header{
+ background:#0f172a;
+ color:white;
+ padding:18px 50px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+.header button{
+ background:#2563eb;
+ border:none;
+ color:white;
+ padding:8px 18px;
+ border-radius:20px;
+ cursor:pointer;
+ margin-left:10px;
+}
+
+/* MAIN */
+.wrapper{
+ width:85%;
+ margin:40px auto;
+}
+
+/* TITLE */
+.pageTitle{
+ margin-bottom:25px;
+}
+
+.pageTitle h1{
+ margin:0;
+ color:#0f172a;
+}
+
+/* CARDS */
+.cards{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:25px;
+ margin-bottom:35px;
+}
+
+.statCard{
+ background:white;
+ padding:30px;
+ border-radius:18px;
+ border:1px solid #e2e8f0;
+ text-align:center;
+}
+
+.statCard h2{
+ font-size:38px;
+ margin:0;
+ margin-bottom:8px;
+}
+
+.statCard p{
+ margin:0;
+ color:#64748b;
+}
+
+/* COLORS */
+.total{ color:#2563eb; }
+.pending{ color:#f59e0b; }
+.resolved{ color:#22c55e; }
+.other{ color:#8b5cf6; }
+
+/* TABLE */
+.tableCard{
+ background:white;
+ padding:25px;
+ border-radius:18px;
+ border:1px solid #e2e8f0;
+}
+
+table{
+ width:100%;
+ border-collapse:collapse;
+ margin-top:15px;
+}
+
+th{
+ text-align:left;
+ padding:14px;
+ border-bottom:2px solid #e2e8f0;
+}
+
+td{
+ padding:14px;
+ border-bottom:1px solid #f1f5f9;
+}
+
+.badgePending{
+ background:#fef3c7;
+ color:#92400e;
+ padding:5px 12px;
+ border-radius:20px;
+ font-size:13px;
+}
+
+.badgeResolved{
+ background:#dcfce7;
+ color:#166534;
+ padding:5px 12px;
+ border-radius:20px;
+ font-size:13px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+ <h2> HOSTEL COMPLAINT ANALYTICS</h2>
+ <div>
+  <button onclick="location.href='index.html'">User</button>
+  <button onclick="location.href='admin.html'">Admin</button>
+ </div>
+</div>
+
+<div class="wrapper">
+
+ <div class="pageTitle">
+  <h1>Complaint Overview</h1>
+ </div>
+
+ <div class="cards">
+  <div class="statCard">
+   <h2 id="total" class="total">0</h2>
+   <p>Total Complaints</p>
+  </div>
+
+  <div class="statCard">
+   <h2 id="pending" class="pending">0</h2>
+   <p>Pending</p>
+  </div>
+
+  <div class="statCard">
+   <h2 id="resolved" class="resolved">0</h2>
+   <p>Resolved</p>
+  </div>
+
+  <div class="statCard">
+   <h2 id="progress" class="other">0</h2>
+   <p>Other Status</p>
+  </div>
+ </div>
+
+ <div class="tableCard">
+  <h3>Latest Complaints</h3>
+
+  <table>
+   <thead>
+    <tr>
+     <th>ID</th>
+     <th>Complaint</th>
+     <th>Status</th>
+    </tr>
+   </thead>
+
+   <tbody id="tableData"></tbody>
+  </table>
+
+ </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

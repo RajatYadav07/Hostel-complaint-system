@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Complaint Desk</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+ margin:0;
+ font-family:Calibri, sans-serif;
+ background:linear-gradient(120deg,#eef3ff,#f9fbff);
+}
+
+/* HEADER */
+.header{
+ background:#0f172a;
+ color:white;
+ padding:18px 50px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+.header h2{
+ margin:0;
+ letter-spacing:1px;
+}
+
+.header button{
+ background:#2563eb;
+ border:none;
+ color:white;
+ padding:8px 18px;
+ border-radius:20px;
+ cursor:pointer;
+ margin-left:10px;
+}
+
+/* MAIN */
+.wrapper{
+ width:65%;
+ margin:50px auto;
+}
+
+.hero{
+ text-align:center;
+ margin-bottom:30px;
+}
+
+.hero h1{
+ margin-bottom:10px;
+ color:#0f172a;
+}
+
+.hero p{
+ color:#475569;
+}
+
+/* FORM CARD */
+.formBox{
+ background:white;
+ padding:35px;
+ border-radius:18px;
+ border:1px solid #e2e8f0;
+}
+
+.formBox h3{
+ margin-top:0;
+}
+
+.inputBox{
+ width:100%;
+ padding:14px;
+ margin-top:6px;
+ margin-bottom:22px;
+ border-radius:10px;
+ border:1px solid #cbd5e1;
+ font-size:15px;
+}
+
+textarea{
+ height:150px;
+ resize:none;
+}
+
+.submit{
+ width:100%;
+ background:#2563eb;
+ border:none;
+ padding:15px;
+ color:white;
+ border-radius:12px;
+ font-size:16px;
+ cursor:pointer;
+ transition:0.2s;
+}
+
+.submit:hover{
+ transform:scale(1.02);
+}
+
+/* FOOT NOTE */
+.note{
+ text-align:center;
+ margin-top:20px;
+ font-size:14px;
+ color:#64748b;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+ <h2>Student Complaint Desk</h2>
+ <div>
+  <button onclick="location.href='index.html'">User</button>
+  <button onclick="location.href='admin.html'">Admin</button>
+ </div>
+</div>
+
+<div class="wrapper">
+
+ <div class="hero">
+  <h1>Raise Your Concern</h1>
+  <p>Your complaint helps us improve campus services.</p>
+ </div>
+
+ <div class="formBox">
+
+  <h3>Complaint Form</h3>
+
+  <label>Student Name</label>
+  <input id="name" class="inputBox" type="text" placeholder="Enter full name">
+
+  <label>Contact Email</label>
+  <input id="email" class="inputBox" type="email" placeholder="Enter email">
+
+  <label>Complaint Title</label>
+  <input id="subject" class="inputBox" type="text" placeholder="Short title">
+
+  <label>Complaint Details</label>
+  <textarea id="txt" class="inputBox" placeholder="Explain your issue clearly"></textarea>
+
+  <button class="submit" onclick="addComplaint()">Register Complaint</button>
+
+ </div>
+
+ <div class="note">
+  Our team usually responds within 24-48 hours.
+ </div>
+
+</div>
+
+<script src="user.js"></script>
+
+</body>
+</html>

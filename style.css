@@ -1,0 +1,92 @@
+/* body{
+    background:#f5f7fb;
+    color:#1f2933;
+    font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+}
+
+.portal-title{
+    font-family:"Poppins", sans-serif;
+    font-size:42px;
+    font-weight:700;
+    letter-spacing:1px;
+    color:#1e293b;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding-top:30px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.buttons button{
+    background:#ffffff;
+    border:1px solid #d1d5db;
+    color:#111827;
+    padding:8px 18px;
+    margin-left:10px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:500;
+}
+
+.buttons button:hover{
+    background:#f3f4f6;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:#ffffff;
+    border:1px solid #e5e7eb;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.card h2{
+    font-size:32px;
+    margin:0;
+    font-weight:600;
+}
+
+.blue{ color:#3b82f6; }
+.yellow{ color:#eab308; }
+.green{ color:#10b981; }
+.purple{ color:#8b5cf6; }
+
+.tablebox{
+    margin-top:40px;
+    background:#ffffff;
+    border:1px solid #e5e7eb;
+    padding:25px;
+    border-radius:20px;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+th{
+    text-align:left;
+    padding-bottom:10px;
+    border-bottom:1px solid #e5e7eb;
+    font-weight:600;
+}
+
+td{
+    padding-top:10px;
+} */
